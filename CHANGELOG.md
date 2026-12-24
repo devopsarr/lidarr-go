@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.2.3 (2026-12-24)
+
+## What's Changed
+* fix(deps): update openapitools/openapi-generator-cli docker tag to v7.29.0 by @devopsarr[bot] in https://github.com/devopsarr/lidarr-go/pull/93
+
+
+**Full Changelog**: https://github.com/devopsarr/lidarr-go/compare/v1.2.2...v1.2.3
+
 ## 1.2.2 (2026-11-27)
 
 ## What's Changed
